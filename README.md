@@ -50,6 +50,7 @@ If you want to rebuild the cache with your own game files, simply delete `quests
 ### Option 1: Download the Executable (Recommended)
 
 Download the latest release from the Releases page and run the `.exe` file directly - no Python installation required.
+https://github.com/P1sco/SROQuestExpCalculator/releases
 
 ### Option 2: Run from Source with PyInstaller
 
